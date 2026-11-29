@@ -1,5 +1,8 @@
 package com.jme3.imgui;
 
+/**
+ * Maps jME renderer strings to the appropriate graphics API type.
+ */
 public enum JmeRendererBackend {
 
     OPENGL,
