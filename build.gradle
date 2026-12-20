@@ -17,9 +17,8 @@ java {
 
 ext {
 //    jmeVersion = '3.9.0-stable'
-    jmeVersion = '3.10.0-beta3'
+    jmeVersion = '3.10.0-stable'
     imguiVersion = '1.92.0'
-
 //    lwjglVersion = '3.4.3'
 }
 
